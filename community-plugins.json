@@ -26052,5 +26052,12 @@
     "author": "Sébastien Dubois",
     "description": "This plugin has not been manually reviewed by Obsidian staff. A 2D pixel art village where your notes become villagers you can explore and chat with using AI",
     "repo": "dsebastien/obsidian-note-village"
+  },
+  {
+    "id": "artifact-embed",
+    "name": "Artifact Embed",
+    "author": "LeonYew-Ley",
+    "description": "Embed interactive HTML files, URLs, or inline HTML as Claude-style sandboxed artifact cards inside notes.",
+    "repo": "LeonYew-Ley/obsidian-artifact-embed"
   }
 ]
